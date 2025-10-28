@@ -1,0 +1,29 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 24px;
+  height: 100%;
+  width: 100%;
+  gap: 5px;
+  .imageWrapper {
+    height: 224px;
+    width: 310px;
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+  .iconWrapper {
+    width: auto;
+    height: 60%;
+    max-height: 400px;
+    svg {
+      height: 100%;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+}

@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+//@import "normalize";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+}
+
+#SuperLocalFanModule-container,
+#SuperLocalFan-root {
+  font-family: 'Nunito', sans-serif;
+}
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.multiline_truncate {
+  width: 100%;
+  max-width: 320px;
+  overflow: hidden;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.preview {
+  strong {
+    font-weight: 700;
+  }
+  ul {
+    list-style: initial;
+
+    & li {
+      list-style-type: inherit;
+    }
+  }
+
+  ol {
+    & li {
+      list-style-type: inherit;
+    }
+  }
+}
